@@ -2,7 +2,7 @@
 
 ## Goal
 
-Learn how `KEDA` works in `k8s` and see test it our for yourself.
+Learn how `KEDA` works in `k8s` and test it our for yourself.
 
 ## Prerequisites
 
